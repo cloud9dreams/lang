@@ -1,0 +1,32 @@
+[
+ {
+  "slug": "everyday-talk",
+  "name": "Everyday talk",
+  "icon": "chats",
+  "order": 1,
+  "file": "everyday-talk.json",
+  "items": 74,
+  "bytes": 19330,
+  "version": "37f2f870"
+ },
+ {
+  "slug": "boxing-training",
+  "name": "Boxing training",
+  "icon": "lightning",
+  "order": 2,
+  "file": "boxing-training.json",
+  "items": 85,
+  "bytes": 19641,
+  "version": "1d1b3edb"
+ },
+ {
+  "slug": "boxing-watching",
+  "name": "Boxing watching",
+  "icon": "eye",
+  "order": 3,
+  "file": "boxing-watching.json",
+  "items": 70,
+  "bytes": 19449,
+  "version": "bd13fc37"
+ }
+]
