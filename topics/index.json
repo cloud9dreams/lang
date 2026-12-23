@@ -28,5 +28,155 @@
   "items": 70,
   "bytes": 19449,
   "version": "bd13fc37"
+ },
+ {
+  "slug": "people",
+  "name": "People",
+  "icon": "users",
+  "order": 4,
+  "file": "people.json",
+  "items": 77,
+  "bytes": 15567,
+  "version": "d4b2bd06"
+ },
+ {
+  "slug": "home",
+  "name": "Home",
+  "icon": "home",
+  "order": 5,
+  "file": "home.json",
+  "items": 62,
+  "bytes": 13091,
+  "version": "c375c066"
+ },
+ {
+  "slug": "daily-life",
+  "name": "Daily life",
+  "icon": "calendar",
+  "order": 6,
+  "file": "daily-life.json",
+  "items": 72,
+  "bytes": 19417,
+  "version": "08b5c280"
+ },
+ {
+  "slug": "free-time",
+  "name": "Free time",
+  "icon": "ticket",
+  "order": 7,
+  "file": "free-time.json",
+  "items": 52,
+  "bytes": 12474,
+  "version": "10324805"
+ },
+ {
+  "slug": "travel",
+  "name": "Travel",
+  "icon": "mapPin",
+  "order": 8,
+  "file": "travel.json",
+  "items": 70,
+  "bytes": 18041,
+  "version": "2e94e37c"
+ },
+ {
+  "slug": "health",
+  "name": "Health",
+  "icon": "heart",
+  "order": 9,
+  "file": "health.json",
+  "items": 77,
+  "bytes": 17057,
+  "version": "4bfdc414"
+ },
+ {
+  "slug": "education",
+  "name": "Education",
+  "icon": "graduationCap",
+  "order": 10,
+  "file": "education.json",
+  "items": 67,
+  "bytes": 17018,
+  "version": "cf2b7034"
+ },
+ {
+  "slug": "work",
+  "name": "Work",
+  "icon": "organization",
+  "order": 11,
+  "file": "work.json",
+  "items": 66,
+  "bytes": 17103,
+  "version": "0618bb88"
+ },
+ {
+  "slug": "shopping",
+  "name": "Shopping",
+  "icon": "creditCard",
+  "order": 12,
+  "file": "shopping.json",
+  "items": 73,
+  "bytes": 15224,
+  "version": "304a8f0a"
+ },
+ {
+  "slug": "food-and-drink",
+  "name": "Food and drink",
+  "icon": "coffeeCup",
+  "order": 13,
+  "file": "food-and-drink.json",
+  "items": 75,
+  "bytes": 14419,
+  "version": "df86b53f"
+ },
+ {
+  "slug": "services",
+  "name": "Services",
+  "icon": "bank",
+  "order": 14,
+  "file": "services.json",
+  "items": 46,
+  "bytes": 13179,
+  "version": "3026de66"
+ },
+ {
+  "slug": "places",
+  "name": "Places",
+  "icon": "signpost",
+  "order": 15,
+  "file": "places.json",
+  "items": 64,
+  "bytes": 19412,
+  "version": "350550e9"
+ },
+ {
+  "slug": "nature",
+  "name": "Nature",
+  "icon": "sun",
+  "order": 16,
+  "file": "nature.json",
+  "items": 64,
+  "bytes": 11825,
+  "version": "64355953"
+ },
+ {
+  "slug": "traditions",
+  "name": "Traditions",
+  "icon": "gift",
+  "order": 17,
+  "file": "traditions.json",
+  "items": 43,
+  "bytes": 11390,
+  "version": "a7122307"
+ },
+ {
+  "slug": "technology-and-media",
+  "name": "Technology and media",
+  "icon": "mobilePhone",
+  "order": 18,
+  "file": "technology-and-media.json",
+  "items": 51,
+  "bytes": 12224,
+  "version": "209ea281"
  }
 ]
